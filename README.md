@@ -88,11 +88,11 @@ fog-recommender-system/model/model_recommendations.pkl
 
 The web application allows users to obtain personalized product recommendations through an intuitive interface.
 
-![Home](screenshots/home.png)
+![Home](screenshots/Home.png)
 
-![Recommendation](screenshots/recommendation.png)
+![Recommendation](screenshots/Recommendation.png)
 
-![Ratings](screenshots/ratings.png)
+![Ratings](screenshots/Ratings.png)
 
 ## Features
 
