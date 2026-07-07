@@ -268,8 +268,6 @@ The Amazon Products Dataset is used exclusively for educational and research pur
 - 📧 mouhamedhoussem813@gmail.com
 - 🔗 LinkedIn: https://www.linkedin.com/in/houssem-eddine-bouagal-98025a297
 - 🌐 Portfolio: https://houssembouagal.github.io/Portfolio/
-- 💻 GitHub: https://github.com/HoussemBouagal
-
 ---
 
 # ⭐ Support
