@@ -267,7 +267,6 @@ This project was developed for **academic and research purposes** as a graduatio
 - 📧 mouhamedhoussem813@gmail.com
 - 🔗 LinkedIn: https://www.linkedin.com/in/houssem-eddine-bouagal-98025a297
 - 🌐 Portfolio: https://houssembouagal.github.io/Portfolio/
-- 💻 GitHub: https://github.com/HoussemBouagal
 
 ---
 
