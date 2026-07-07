@@ -31,30 +31,27 @@ The trained recommendation model is **not included** in this repository due to G
 
 Before running the project, download the trained model from the following Google Drive link:
 
-🔗 **Google Drive:**
+**Google Drive**
 
 https://drive.google.com/file/d/1eBp4Vn8hsQ93HB3gLyuJr4-ysa2Q147Y/view?usp=sharing
+
 ---
 
 ## Model Setup
 
-### 1️⃣ Download the trained model
-
-Download the file:
+### 1. Download the trained model
 
 ```text
 model_recommendations.pkl
 ```
 
-from the Google Drive link above.
-
-### 2️⃣ Create the following folder (if it does not already exist)
+### 2. Create the folder
 
 ```text
 model/
 ```
 
-### 3️⃣ Place the downloaded file inside the folder
+### 3. Place the file inside
 
 ```text
 fog-recommender-system/
@@ -63,14 +60,15 @@ fog-recommender-system/
 │   └── model_recommendations.pkl
 ```
 
-The final path should be:
+Final path:
 
 ```text
 fog-recommender-system/model/model_recommendations.pkl
 ```
----
 
 > **Important:** The application will not start unless the trained model is placed inside the `model/` directory.
+
+---
 
 # 🏗️ System Architecture
 
@@ -121,16 +119,24 @@ The web application allows users to obtain personalized product recommendations 
 
 # 🤖 Machine Learning Model
 
-- **Recommendation Technique:** Content-Based Filtering
-- **Feature Extraction:** TF-IDF Vectorizer
-- **Similarity Algorithm:** K-Nearest Neighbors (KNN)
-- **Model Serialization:** Joblib (.pkl)
+- Recommendation Technique: **Content-Based Filtering**
+- Feature Extraction: **TF-IDF Vectorizer**
+- Similarity Algorithm: **K-Nearest Neighbors (KNN)**
+- Model Serialization: **Joblib (.pkl)**
+
+---
+
+# 🎓 Academic Achievement
+
+This repository contains my **Master's Graduation Project**, successfully completed as part of the requirements for obtaining the **Master's Degree in Computer Science**.
+
+The project focuses on designing and implementing an intelligent recommendation system deployed in a **Fog Computing** environment using **Machine Learning** techniques.
+
+Experimental evaluation demonstrated the effectiveness of Fog Computing in reducing response latency compared with traditional Cloud deployment.
 
 ---
 
 # 📊 Model Evaluation
-
-The recommendation model was evaluated using **Mean Absolute Error (MAE)** and **Root Mean Squared Error (RMSE)** for different values of **K**.
 
 | Metric | Description |
 |---------|-------------|
@@ -145,13 +151,9 @@ The recommendation model was evaluated using **Mean Absolute Error (MAE)** and *
 
 ![RMSE Curve](docs/rmse_curve.png)
 
-The MAE and RMSE curves illustrate the variation of prediction error as the number of neighbors (**K**) changes.
-
 ---
 
 # 📊 Experimental Results
-
-The proposed recommendation system was experimentally evaluated in both **Cloud Computing** and **Fog Computing** environments.
 
 | Environment | Average Latency |
 |-------------|----------------:|
@@ -162,8 +164,8 @@ The proposed recommendation system was experimentally evaluated in both **Cloud 
 
 - ⚡ Latency Reduction: **242 ms**
 - 📈 Performance Improvement: **18.37% faster than Cloud**
-- 🚀 Faster response through Fog deployment.
-- 🌐 Reduced communication delay.
+- 🚀 Faster response through Fog deployment
+- 🌐 Reduced communication delay
 
 ---
 
@@ -193,7 +195,6 @@ The recommendation system uses the **Amazon Products Dataset**, including produc
 
 ```text
 fog-recommender-system/
-│
 ├── app.py
 ├── README.md
 ├── requirements.txt
@@ -257,8 +258,6 @@ Open: `http://127.0.0.1:5000`
 
 This project was developed for **academic and research purposes** as a graduation project.
 
-The Amazon Products Dataset is used exclusively for educational and research purposes.
-
 ---
 
 # 👨‍💻 Author
@@ -268,6 +267,8 @@ The Amazon Products Dataset is used exclusively for educational and research pur
 - 📧 mouhamedhoussem813@gmail.com
 - 🔗 LinkedIn: https://www.linkedin.com/in/houssem-eddine-bouagal-98025a297
 - 🌐 Portfolio: https://houssembouagal.github.io/Portfolio/
+- 💻 GitHub: https://github.com/HoussemBouagal
+
 ---
 
 # ⭐ Support
