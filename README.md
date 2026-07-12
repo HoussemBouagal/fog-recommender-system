@@ -5,7 +5,7 @@ An intelligent product recommendation system deployed in a **Fog Computing** env
 The system processes recommendation requests at the **Fog layer** to reduce response latency while maintaining high recommendation accuracy.
 
 > 🎓 **Master's Graduation Project**  
-> 📄 **Presented at the 8th International Conference I'AM 2025**  
+> 📄 **Presented at the 8th International Conference I'AM 25**  
 > 📜 **License:** MIT License
 
 ---
@@ -156,7 +156,7 @@ The proposed system leverages **Content-Based Filtering**, **TF-IDF Vectorizatio
 
 The experimental evaluation demonstrated that deploying the recommendation engine at the **Fog layer** significantly reduced response latency compared with traditional **Cloud Computing**, while maintaining the same recommendation quality.
 
-This work was successfully completed as my **Master's graduation project** and later presented at the **8th International Conference I'AM 2025** as part of my research in **Computer Science**.
+This work was successfully completed as my **Master's graduation project** and later presented at the **8th International Conference I'AM 25** as part of my research in **Computer Science**.
 
 ---
 # 🎤 Conference Presentation
@@ -171,7 +171,7 @@ The research was successfully presented at the **8th International Conference I'
 
 ### Conference Information
 
-- 📅 Conference: **8th International Conference I'AM 2025**
+- 📅 Conference: **8th International Conference I'AM 25**
 - 🏛️ Institution: University of 8 May 1945 Guelma
 - 📍 Location: Guelma, Algeria
 - 🎓 Research Type: Master's Graduation Research
