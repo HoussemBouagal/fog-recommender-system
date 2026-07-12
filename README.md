@@ -146,16 +146,6 @@ The recommendation model was evaluated using standard regression metrics.
 </p>
 
 ---
-
-# 🏆 Research Contribution
-
-This project was completed as part of the requirements for obtaining the **Master's Degree in Computer Science**.
-
-The research focuses on designing and implementing an intelligent recommendation system deployed in a **Fog Computing** environment using **Machine Learning** techniques.
-
-The experimental evaluation demonstrated that Fog Computing significantly reduces response latency while preserving recommendation quality.
-
----
 # 🎓 Graduation Project
 
 This repository contains my **Master's Graduation Project**, completed as part of the requirements for obtaining the **Master's Degree in Computer Science**.
