@@ -156,7 +156,19 @@ The research focuses on designing and implementing an intelligent recommendation
 The experimental evaluation demonstrated that Fog Computing significantly reduces response latency while preserving recommendation quality.
 
 ---
+# 🎓 Graduation Project
 
+This repository contains my **Master's Graduation Project**, completed as part of the requirements for obtaining the **Master's Degree in Computer Science**.
+
+The project focuses on the design and implementation of an intelligent product recommendation system deployed in a **Fog Computing** environment using **Machine Learning** techniques.
+
+The proposed system leverages **Content-Based Filtering**, **TF-IDF Vectorization**, and the **K-Nearest Neighbors (KNN)** algorithm to deliver fast and accurate recommendations while reducing response latency by processing requests closer to end users.
+
+The experimental evaluation demonstrated that deploying the recommendation engine at the **Fog layer** significantly reduced response latency compared with traditional **Cloud Computing**, while maintaining the same recommendation quality.
+
+This work was successfully completed as my **Master's graduation project** and later presented at the **8th International Conference I'AM 2025** as part of my research in **Computer Science**.
+
+---
 # 🎤 Conference Presentation
 
 The research was successfully presented at the **8th International Conference I'AM 2025**, organized by the **University of 8 May 1945 Guelma (Algeria)**.
