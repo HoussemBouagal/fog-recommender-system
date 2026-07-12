@@ -203,12 +203,16 @@ The project uses the **Amazon Products Dataset**, including:
 
 # 🛠️ Technologies Used
 
-### Programming
-
-- Python
-- JavaScript
+### Front-End
 - HTML5
 - CSS3
+- Tailwind CSS
+- Bootstrap
+- JavaScript
+
+### Back-End
+- Flask
+
 
 ### Machine Learning
 
@@ -217,14 +221,8 @@ The project uses the **Amazon Products Dataset**, including:
 - NumPy
 - Joblib
 
-### Web Framework
-
-- Flask
-
-### Front-End
-
-- Bootstrap
-- Tailwind CSS
+### Cloud
+- Google Colab
 
 ---
 
