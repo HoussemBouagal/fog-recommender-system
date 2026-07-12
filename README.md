@@ -135,6 +135,35 @@ The project focuses on designing and implementing an intelligent recommendation 
 Experimental evaluation demonstrated the effectiveness of Fog Computing in reducing response latency compared with traditional Cloud deployment.
 
 ---
+# 🏆 Research & Conference Achievement
+
+This project was successfully presented at the **8th International Conference I'AM 2025**, organized by the **University of 8 May 1945 Guelma, Algeria**, as part of my Master's research in Computer Science.
+
+The research focuses on designing and evaluating an intelligent recommendation system deployed in a **Fog Computing** environment using **Machine Learning** techniques.
+
+The experimental evaluation demonstrated that deploying the recommendation engine at the Fog layer reduced response latency by **18.37%** while maintaining the same recommendation accuracy compared with traditional Cloud deployment.
+
+## 📄 Conference Poster
+
+<p align="center">
+<img src="docs/article.png" width="900">
+</p>
+
+### Conference Information
+
+- 📅 Conference: **8th International Conference I'AM 2025**
+- 🏛️ Institution: **University of 8 May 1945 Guelma**
+- 📍 Location: Guelma, Algeria
+- 🎓 Research Type: Master's Graduation Research
+- 📌 Presentation Format: Scientific Poster
+
+### Research Contributions
+
+- Designed a Fog-based recommendation architecture for IoT environments.
+- Implemented a Content-Based Recommendation System using TF-IDF and KNN.
+- Compared Fog Computing and Cloud Computing deployments.
+- Demonstrated an **18.37% reduction in response latency** while maintaining recommendation accuracy.
+---
 
 # 📊 Model Evaluation
 
@@ -209,6 +238,7 @@ fog-recommender-system/
 │   ├── Architecture.png
 │   ├── workflow.png
 │   ├── mae_curve.png
+│   ├── article.png
 │   └── rmse_curve.png
 └── screenshots/
     ├── home.png
